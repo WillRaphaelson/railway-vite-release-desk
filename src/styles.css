@@ -26,3 +26,4 @@ h2 { font-size: 1.15rem; margin: 0; line-height: 1.25; }
 .changes { max-width: 46rem; border: 1px solid #cbd8cd; background: #fbfcf8; border-radius: .8rem; padding: 1.35rem; }
 .changes ul { margin: .65rem 0 0; padding-left: 1.1rem; }
 @media (max-width: 630px) { .release-list a { grid-template-columns: 3.2rem 1fr; gap: .75rem; } .date { grid-column: 2; } }
+.channel { color: #fff; background: #287447; padding: .2rem .55rem; border-radius: .35rem; font-size: .82rem; font-weight: 700; }

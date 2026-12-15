@@ -28,7 +28,7 @@ function ReleaseDetail() {
   return <article className="detail">
     <Link className="back" to="/">← All releases</Link>
     <div className="intro">
-      <div className="meta"><span className="version">v{release.version}</span><span>{release.date}</span></div>
+      <div className="meta"><span className="version">v{release.version}</span><span className="channel">{release.channel}</span><span>{release.date}</span></div>
       <h1>{release.title}</h1>
       <p>{release.summary}</p>
     </div>
